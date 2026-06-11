@@ -1,0 +1,189 @@
+[
+	{
+		"file": "shipwright:entities/nonliving/catboat",
+		"op": "add",
+		"path": "/server/behaviors/-",
+		"value": { "code": "icebreaker" },
+		"dependsOn": [
+			{
+				"modid": "shipwright"
+			}
+		]
+	},
+	{
+		"file": "shipwright:entities/nonliving/catboat-construction",
+		"op": "add",
+		"path": "/server/behaviors/-",
+		"value": { "code": "icebreaker" },
+		"dependsOn": [
+			{
+				"modid": "shipwright"
+			}
+		]
+	},
+	{
+		"file": "shipwright:entities/nonliving/coracle",
+		"op": "add",
+		"path": "/server/behaviors/-",
+		"value": { "code": "icebreaker" },
+		"dependsOn": [
+			{
+				"modid": "shipwright"
+			}
+		]
+	},
+	{
+		"file": "shipwright:entities/nonliving/coracle-construction",
+		"op": "add",
+		"path": "/server/behaviors/-",
+		"value": { "code": "icebreaker" },
+		"dependsOn": [
+			{
+				"modid": "shipwright"
+			}
+		]
+	},
+	{
+		"file": "shipwright:entities/nonliving/drakkar",
+		"op": "add",
+		"path": "/server/behaviors/-",
+		"value": { "code": "icebreaker" },
+		"dependsOn": [
+			{
+				"modid": "shipwright"
+			}
+		]
+	},
+	{
+		"file": "shipwright:entities/nonliving/drakkar-construction",
+		"op": "add",
+		"path": "/server/behaviors/-",
+		"value": { "code": "icebreaker" },
+		"dependsOn": [
+			{
+				"modid": "shipwright"
+			}
+		]
+	},
+	{
+		"file": "shipwright:entities/nonliving/kayak",
+		"op": "add",
+		"path": "/server/behaviors/-",
+		"value": { "code": "icebreaker" },
+		"dependsOn": [
+			{
+				"modid": "shipwright"
+			}
+		]
+	},
+	{
+		"file": "shipwright:entities/nonliving/kayak-construction",
+		"op": "add",
+		"path": "/server/behaviors/-",
+		"value": { "code": "icebreaker" },
+		"dependsOn": [
+			{
+				"modid": "shipwright"
+			}
+		]
+	},
+	{
+		"file": "shipwright:entities/nonliving/largejunker",
+		"op": "add",
+		"path": "/server/behaviors/-",
+		"value": { "code": "icebreaker" },
+		"dependsOn": [
+			{
+				"modid": "shipwright"
+			}
+		]
+	},
+	{
+		"file": "shipwright:entities/nonliving/punter",
+		"op": "add",
+		"path": "/server/behaviors/-",
+		"value": { "code": "icebreaker" },
+		"dependsOn": [
+			{
+				"modid": "shipwright"
+			}
+		]
+	},
+	{
+		"file": "shipwright:entities/nonliving/punter-construction",
+		"op": "add",
+		"path": "/server/behaviors/-",
+		"value": { "code": "icebreaker" },
+		"dependsOn": [
+			{
+				"modid": "shipwright"
+			}
+		]
+	},
+	{
+		"file": "shipwright:entities/nonliving/reedlongboat",
+		"op": "add",
+		"path": "/server/behaviors/-",
+		"value": { "code": "icebreaker" },
+		"dependsOn": [
+			{
+				"modid": "shipwright"
+			}
+		]
+	},
+	{
+		"file": "shipwright:entities/nonliving/reedlongboat-construction",
+		"op": "add",
+		"path": "/server/behaviors/-",
+		"value": { "code": "icebreaker" },
+		"dependsOn": [
+			{
+				"modid": "shipwright"
+			}
+		]
+	},
+	{
+		"file": "shipwright:entities/nonliving/sailedreedboat",
+		"op": "add",
+		"path": "/server/behaviors/-",
+		"value": { "code": "icebreaker" },
+		"dependsOn": [
+			{
+				"modid": "shipwright"
+			}
+		]
+	},
+	{
+		"file": "shipwright:entities/nonliving/sailedreedboat-construction",
+		"op": "add",
+		"path": "/server/behaviors/-",
+		"value": { "code": "icebreaker" },
+		"dependsOn": [
+			{
+				"modid": "shipwright"
+			}
+		]
+	},
+	{
+		"file": "shipwright:entities/nonliving/totora",
+		"op": "add",
+		"path": "/server/behaviors/-",
+		"value": { "code": "icebreaker" },
+		"dependsOn": [
+			{
+				"modid": "shipwright"
+			}
+		]
+	},
+	{
+		"file": "shipwright:entities/nonliving/totora-construction",
+		"op": "add",
+		"path": "/server/behaviors/-",
+		"value": { "code": "icebreaker" },
+		"dependsOn": [
+			{
+				"modid": "shipwright"
+			}
+		]
+	}
+]

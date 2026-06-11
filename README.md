@@ -23,8 +23,7 @@ General recipe pattern:
 
 ### 📦 Installation
 *   **Mod Type:** Required on both **Server and Client**.
-*   **VS 1.22+**: Use the release built on .NET 10 (Folder: 1.22).
-*   **VS 1.21.6**: Use the release built on .NET 8 (Folder: 1.21.6).
+*   **VS 1.22+**: Requires game version 1.22.0+ (built on .NET 10).
 
 ### ⚖️ License & Permissions
 This mod is licensed under the **GNU GPL v3**.
